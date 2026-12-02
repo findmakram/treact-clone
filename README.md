@@ -1,30 +1,34 @@
-# 🌐 Treact Clone
+# Treact Clone
 
-**Treact Clone** is a responsive, interactive replication of the Treact social platform. Designed to showcase essential social media functionalities, this project demonstrates dynamic content interaction, UI responsiveness, and polished layout using core web technologies.
+A responsive landing page modeled on the [Treact](https://treact.owaiskhan.me/) React UI template, rebuilt with plain HTML, CSS and JavaScript.
 
-## 🚀 Features
+**Live site:** https://findmakram.github.io/treact-clone/
 
-- 📱 **Responsive Design** – Seamlessly adapts across mobile, tablet, and desktop devices.
-- 💬 **Dynamic Content Interaction** – Create posts, engage with content via likes and comments, and see real-time updates.
-- 🎨 **Polished UI** – Styled with **Bootstrap** and custom **CSS** for a clean, modern interface.
+![Screenshot of the Treact clone landing page](./screenshot.png)
 
-## 🧰 Tech Stack
+## Features
 
-| Category        | Technologies         |
-|----------------|----------------------|
-| **Frontend**    | HTML5, CSS3, JavaScript |
-| **Styling**     | Bootstrap, Custom CSS |
+- Sections for hero, services, quality work, steps, values, pricing, testimonials, FAQs and a call to action
+- Sections slide in as they scroll into view (`IntersectionObserver`)
+- Mobile navigation with a hamburger menu
+- Responsive layout written in plain CSS
 
-## 📸 Screenshots
-
-<!-- Optional: Add screenshots here -->
-![Screenshot 1](./TReact-Clone.png)
-
-## 📦 Installation
-
-To run this project locally:
+## Running locally
 
 ```bash
-git clone https://github.com/pharaohmak/TReact-Clone.git
-cd TReact-Clone
-open index.html
+git clone https://github.com/findmakram/treact-clone.git
+cd treact-clone
+open index.html   # or double-click the file
+```
+
+## Project structure
+
+```
+index.html  Page markup
+styles.css  Layout and styles
+script.js   Scroll animations and mobile menu
+```
+
+## Author
+
+Makram Ibrahim: [findmak.com](https://www.findmak.com) · [GitHub](https://github.com/findmakram) · [LinkedIn](https://www.linkedin.com/in/mak-ibrahim/)
